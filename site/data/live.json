@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 13:39 IST",
+ "updated": "2026-12-02 16:55 IST",
  "predictions": [
   {
    "date": "2026-10-30",
@@ -547,9 +547,9 @@
     "nikkei": true,
     "hangseng": true
    },
-   "actual": null,
-   "ret": null,
-   "correct": null
+   "actual": "DOWN",
+   "ret": -0.86,
+   "correct": false
   }
  ]
 }
