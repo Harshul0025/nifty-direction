@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 22:29 IST",
+ "updated": "2026-12-11 08:19 IST",
  "predictions": [
   {
    "date": "2026-10-30",
@@ -700,6 +700,31 @@
    "actual": "DOWN",
    "ret": -0.94,
    "correct": false
+  },
+  {
+   "date": "2026-12-11",
+   "p_up": 0.269,
+   "pred": "DOWN",
+   "confident": true,
+   "stage": "live",
+   "made_at": "2026-12-11 08:19 IST",
+   "trained_on_days": 2687,
+   "last_finished_day": "2026-12-10",
+   "inputs": {
+    "sp500_night": -2.91,
+    "usvix_night": 26.53,
+    "crude_night": -2.05,
+    "usdinr_night": -0.05,
+    "nikkei_gap": -1.67,
+    "hangseng_gap": -1.7
+   },
+   "asia_open": {
+    "nikkei": true,
+    "hangseng": true
+   },
+   "actual": null,
+   "ret": null,
+   "correct": null
   }
  ]
 }
